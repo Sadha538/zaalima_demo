@@ -6,7 +6,7 @@
 
 body {
     font-family: SFProText-Regular, Helvetica, Arial, sans-serif;
-    background-color: #f0f2f5;
+    background-color: #c813a4;
     color: #1c1e21;
     line-height: 1.34;
 }
@@ -147,7 +147,7 @@ body {
 .create-page-link {
     color: #1c1e21;
     text-decoration: none;
-    font-size: 14px;
+    font-size: 15px;
 }
 
 .create-page-link:hover {
